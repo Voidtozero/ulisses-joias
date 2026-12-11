@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /ulisses-joias/painel/
+Disallow: /ulisses-joias/carrinho/
+Disallow: /ulisses-joias/pedido/
+Sitemap: https://voidtozero.github.io/ulisses-joias/sitemap.xml

@@ -1,0 +1,180 @@
+[
+  {
+    "id": "p001",
+    "slug": "anel-solitario-aurora",
+    "nome": "Anel Solitário Aurora",
+    "categoria": "aneis",
+    "material": "Ouro 18k",
+    "preco": 289000,
+    "descricao": "Solitário clássico com zircônia lapidação brilhante em garras de ouro 18k. Aro de 2 mm, confortável para o dia a dia.",
+    "imagens": [
+      "static/img/anel-ouro.svg",
+      "static/img/anel-branco.svg"
+    ],
+    "ativo": true,
+    "destaque": true,
+    "lancamento": true,
+    "criadoEm": "2026-11-01T00:00:00.000Z"
+  },
+  {
+    "id": "p002",
+    "slug": "alianca-lisa-tradicional",
+    "nome": "Aliança Lisa Tradicional",
+    "categoria": "aneis",
+    "material": "Ouro 18k",
+    "preco": 159000,
+    "descricao": "Aliança abaulada de 4 mm com acabamento polido. Gravação interna gratuita.",
+    "imagens": [
+      "static/img/anel-ouro.svg"
+    ],
+    "ativo": true,
+    "destaque": false,
+    "lancamento": false,
+    "criadoEm": "2026-11-02T00:00:00.000Z"
+  },
+  {
+    "id": "p003",
+    "slug": "anel-aro-fino-prata",
+    "nome": "Anel Aro Fino Prata",
+    "categoria": "aneis",
+    "material": "Prata 925",
+    "preco": 18900,
+    "descricao": "Anel delicado em prata 925 para usar sozinho ou combinar com outros.",
+    "imagens": [
+      "static/img/anel-prata.svg"
+    ],
+    "ativo": true,
+    "destaque": false,
+    "lancamento": true,
+    "criadoEm": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "id": "p004",
+    "slug": "colar-gota-dourada",
+    "nome": "Colar Gota Dourada",
+    "categoria": "colares",
+    "material": "Ouro 18k",
+    "preco": 219000,
+    "descricao": "Corrente veneziana de 45 cm com pingente gota e ponto de luz.",
+    "imagens": [
+      "static/img/colar-ouro.svg",
+      "static/img/colar-branco.svg"
+    ],
+    "ativo": true,
+    "destaque": true,
+    "lancamento": true,
+    "criadoEm": "2026-11-04T00:00:00.000Z"
+  },
+  {
+    "id": "p005",
+    "slug": "colar-pingente-lua",
+    "nome": "Colar Pingente Lua",
+    "categoria": "colares",
+    "material": "Prata 925",
+    "preco": 24900,
+    "descricao": "Corrente de 40 cm com extensor e pingente polido em prata 925.",
+    "imagens": [
+      "static/img/colar-prata.svg"
+    ],
+    "ativo": true,
+    "destaque": false,
+    "lancamento": false,
+    "criadoEm": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "p006",
+    "slug": "brincos-gota-classica",
+    "nome": "Brincos Gota Clássica",
+    "categoria": "brincos",
+    "material": "Ouro 18k",
+    "preco": 134000,
+    "descricao": "Par de brincos em gota com tarraxa de pressão. Leves para usar o dia todo.",
+    "imagens": [
+      "static/img/brinco-ouro.svg"
+    ],
+    "ativo": true,
+    "destaque": true,
+    "lancamento": false,
+    "criadoEm": "2026-11-06T00:00:00.000Z"
+  },
+  {
+    "id": "p007",
+    "slug": "brincos-argola-prata",
+    "nome": "Brincos Argola Prata",
+    "categoria": "brincos",
+    "material": "Prata 925",
+    "preco": 15900,
+    "descricao": "Argolas médias de 2 cm em prata 925 com fecho click.",
+    "imagens": [
+      "static/img/brinco-prata.svg"
+    ],
+    "ativo": true,
+    "destaque": false,
+    "lancamento": true,
+    "criadoEm": "2026-11-07T00:00:00.000Z"
+  },
+  {
+    "id": "p008",
+    "slug": "brincos-gota-ouro-branco",
+    "nome": "Brincos Gota Ouro Branco",
+    "categoria": "brincos",
+    "material": "Ouro branco 18k",
+    "preco": 148000,
+    "descricao": "Gota em ouro branco 18k com banho de ródio, brilho frio e discreto.",
+    "imagens": [
+      "static/img/brinco-branco.svg"
+    ],
+    "ativo": true,
+    "destaque": false,
+    "lancamento": false,
+    "criadoEm": "2026-11-08T00:00:00.000Z"
+  },
+  {
+    "id": "p009",
+    "slug": "pulseira-riviera",
+    "nome": "Pulseira Riviera",
+    "categoria": "pulseiras",
+    "material": "Ouro 18k",
+    "preco": 389000,
+    "descricao": "Pulseira rígida com pontos de luz cravados à mão. Fecho de segurança.",
+    "imagens": [
+      "static/img/pulseira-ouro.svg"
+    ],
+    "ativo": true,
+    "destaque": true,
+    "lancamento": true,
+    "criadoEm": "2026-11-09T00:00:00.000Z"
+  },
+  {
+    "id": "p010",
+    "slug": "bracelete-liso-prata",
+    "nome": "Bracelete Liso Prata",
+    "categoria": "pulseiras",
+    "material": "Prata 925",
+    "preco": 32900,
+    "descricao": "Bracelete aberto em prata 925, ajustável ao pulso.",
+    "imagens": [
+      "static/img/pulseira-prata.svg"
+    ],
+    "ativo": true,
+    "destaque": false,
+    "lancamento": false,
+    "criadoEm": "2026-11-10T00:00:00.000Z"
+  },
+  {
+    "id": "p011",
+    "slug": "pulseira-ouro-branco",
+    "nome": "Pulseira Ouro Branco",
+    "categoria": "pulseiras",
+    "material": "Ouro branco 18k",
+    "preco": 259000,
+    "descricao": "Pulseira rígida em ouro branco 18k com acabamento espelhado.",
+    "imagens": [
+      "static/img/pulseira-branco.svg"
+    ],
+    "ativo": true,
+    "destaque": false,
+    "lancamento": false,
+    "criadoEm": "2026-11-11T00:00:00.000Z"
+  }
+]
